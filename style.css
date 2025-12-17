@@ -1,0 +1,148 @@
+* {
+  margin: 0;
+  padding: 0;
+}
+
+/* Variáveis de cor */
+:root {
+  --bg-default: #f5f4f0;
+  --border-primary: #d9d9d9;
+  --text-primary: #1b1b1b;
+  --text-secondary: #333333;
+  --text-tertiary: #696969;
+  --text-headline: #0c51a7;
+
+  /* Variável de fonte */
+  --font-poppins: "Poppins", Arial, Helvetica, sans-serif;
+}
+
+/* Classes de cor */
+.bg-d {
+  background-color: var(--bg-default);
+}
+
+.bd-p {
+  border-color: var(--border-primary);
+}
+
+.t-p {
+  color: var(--text-primary);
+}
+
+.t-s {
+  color: var(--text-secondary);
+}
+
+.t-t {
+  color: var(--text-tertiary);
+}
+
+.t-h {
+  color: var(--text-headline);
+}
+
+/* Classes Tipograficas */
+.font-h1 {
+  font-family: var(--font-poppins);
+  font-size: 36px;
+  font-weight: bold;
+}
+
+.font-h2 {
+  font-family: var(--font-poppins);
+  font-size: 32px;
+  font-weight: bold;
+}
+
+.font-h3 {
+  font-family: var(--font-poppins);
+  font-size: 28px;
+  font-weight: bold;
+}
+
+.font-headline {
+  font-family: var(--font-poppins);
+  font-size: 16px;
+  font-weight: bold;
+}
+
+.font-paragraph {
+  font-family: var(--font-poppins);
+  font-size: 16px;
+  font-weight: 400;
+}
+
+/* Css do Site */
+body {
+  background-color: var(--bg-default);
+}
+
+header h1 {
+  margin-top: 8px;
+  margin-bottom: 40px;
+}
+
+.divider {
+  width: 100%;
+  height: 1px;
+  margin: 36px 0;
+  background-color: var(--border-primary);
+}
+
+.divider1 {
+  width: 100%;
+  height: 1px;
+  margin: 20px 0;
+  background-color: var(--border-primary);
+}
+
+#container {
+  width: 1200px;
+  margin: 88px auto;
+}
+
+img {
+  width: 100%;
+  border-radius: 28px;
+}
+
+.about img {
+  height: 660px;
+  object-fit: cover;
+}
+
+.about p {
+  margin-top: 20px;
+  margin-bottom: 40px;
+  text-align: center;
+}
+
+.content {
+  padding: 52px 0px;
+  box-sizing: border-box;
+}
+
+.content h2 {
+  margin-top: 4px;
+  margin-bottom: 8px;
+}
+
+.location img {
+  height: 350px;
+  object-fit: cover;
+}
+
+.location img:first-child {
+  margin-top: 64px;
+}
+
+.location h3 {
+  margin-top: 20px;
+  margin-bottom: 4px;
+}
+
+footer {
+  text-align: center;
+  margin-bottom: 48px;  
+}
+
